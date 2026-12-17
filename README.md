@@ -49,7 +49,7 @@ A fictional company, **Harbor Point Services**, onboards **Daniel Rivera** as a 
 - Verified membership **from both the group and user perspectives**.
 - Checked **successful add and remove events** in Microsoft Entra audit logs.
 - Kept **business approval** separate from **technical success**: the simulated scenario supplied approval; the directory audit records do not establish that approval independently.
-- Prepared the shared images as cropped, **pixel-redacted copies** to avoid exposing personal email addresses, tenant/object identifiers, or other sensitive account data.
+- Prepared cropped screenshots with permanent, opaque redactions to protect personal account information and sensitive identifiers.
 
 ## Outcome and scope
 
@@ -61,7 +61,7 @@ A fictional company, **Harbor Point Services**, onboards **Daniel Rivera** as a 
 
 ## Skills demonstrated
 
-Microsoft Entra ID · Identity provisioning · Security groups · Group membership administration · Joiner/mover workflow · Access removal · Directory audit investigation · Least privilege · Evidence-based troubleshooting
+Microsoft Entra ID · Identity provisioning · Security groups · Group membership administration · Joiner/mover workflow · Security-group membership removal · Directory audit investigation · Least privilege · Audit evidence verification troubleshooting
 
 ---
 

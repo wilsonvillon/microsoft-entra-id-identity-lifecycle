@@ -61,7 +61,7 @@ A fictional company, **Harbor Point Services**, onboards **Daniel Rivera** as a 
 
 ## Skills demonstrated
 
-Microsoft Entra ID · Identity provisioning · Security groups · Group membership administration · Joiner/mover workflow · Security-group membership removal · Directory audit investigation · Least privilege · Audit evidence verification troubleshooting
+Microsoft Entra ID · Identity provisioning · Security groups · Group membership administration · Joiner/mover workflow · Security-group membership removal · Directory audit investigation · Least privilege · Audit evidence verification
 
 ---
 
